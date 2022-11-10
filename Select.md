@@ -8,8 +8,7 @@
 </FormKit>
 ```
 
-#### elSelect
-Custom template
+## Custom template
 ```html
 <template>
   <FormKit type="elSelect" label="select (Custom template)" name="input1" :options="cities">
