@@ -1,5 +1,3 @@
-# elSelect
-
 ## Basic Usage
 
 ```html
