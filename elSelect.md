@@ -2,23 +2,25 @@
 
 ```html
 <FormKit type="form" value="data">
-    <FormKit type="elSelect" label="select" name="input1" :options="cities">
+  <FormKit type="elSelect" label="select" name="input1" :options="cities">
 </FormKit>
 ```
 
 ## Custom template
 ```html
 <template>
-  <FormKit type="elSelect" label="select (Custom template)" name="input1" :options="cities">
-      <template #option="{ item }">
-          <span style="float: left">{{ item.label }}</span>
-          <span style="
-              float: right;
-              color: var(--el-text-color-secondary);
-              font-size: 13px;
-              ">{{ item.value }}
-          </span>
-      </template>
+  <FormKit type="form" value="data">
+    <FormKit type="elSelect" label="select (Custom template)" name="input1" :options="cities">
+        <template #option="{ item }">
+            <span style="float: left">{{ item.label }}</span>
+            <span style="
+                float: right;
+                color: var(--el-text-color-secondary);
+                font-size: 13px;
+                ">{{ item.value }}
+            </span>
+        </template>
+    </FormKit>
   </FormKit>
 <template>
 ```
