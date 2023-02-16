@@ -2,7 +2,7 @@
 
 ```html
 <FormKit type="form" value="data">
-  <FormKit type="elSelect" label="select" name="input1" :options="cities">
+  <FormKit type="el-select" label="select" name="input1" :options="cities">
 </FormKit>
 ```
 
@@ -10,7 +10,7 @@
 ```html
 <template>
   <FormKit type="form" value="data">
-    <FormKit type="elSelect" label="select (Custom template)" name="input1" :options="cities">
+    <FormKit type="el-select" label="select (Custom template)" name="input1" :options="cities">
         <template #option="{ item }">
             <span style="float: left">{{ item.label }}</span>
             <span style="
